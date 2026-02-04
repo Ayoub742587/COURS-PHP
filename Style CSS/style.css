@@ -1,0 +1,249 @@
+/* ============================================
+   STYLES PERSONNALISÉS POUR TP2
+   ============================================ */
+
+body {
+    background-color: #f5f6fa;
+    min-height: 100vh;
+    padding: 40px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #2c3e50;
+    letter-spacing: -0.5px;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+/* ============================================
+   STYLES DU TABLEAU
+   ============================================ */
+
+.table {
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.table thead {
+    background-color: #f8f9fc;
+    border-bottom: 2px solid #e8eef7;
+}
+
+.table thead th {
+    border: none;
+    padding: 16px 18px;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+    vertical-align: middle;
+    color: #5a6c7d;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid #e8eef7;
+    transition: all 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fc;
+}
+
+.table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.table tbody td {
+    padding: 16px 18px;
+    vertical-align: middle;
+    font-size: 14px;
+    color: #3a4556;
+    word-wrap: break-word;
+    max-width: 150px;
+}
+
+/* Alternance des couleurs des lignes */
+.table tbody tr:nth-child(even) {
+    background-color: #fbfcfe;
+}
+
+/* ============================================
+   STYLES DES BOUTONS
+   ============================================ */
+
+.btn {
+    padding: 8px 16px;
+    font-weight: 500;
+    font-size: 12px;
+    letter-spacing: 0.3px;
+    border-radius: 5px;
+    border: none;
+    transition: all 0.2s ease;
+    display: inline-block;
+    margin-right: 6px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.btn-warning {
+    background-color: #ffa500;
+    color: white;
+}
+
+.btn-warning:hover {
+    background-color: #ff8c00;
+    color: white;
+}
+
+.btn-danger {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: #c0392b;
+    color: white;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+    margin-top: 15px;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+    color: white;
+}
+
+/* ============================================
+   STYLES DES CARTES
+   ============================================ */
+
+.card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: all 0.2s ease;
+    background: white;
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.card-header {
+    background-color: #3498db;
+    border-bottom: none;
+    padding: 18px;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.3px;
+    color: white;
+}
+
+.card-body {
+    padding: 28px;
+}
+
+/* ============================================
+   STYLES DES INPUTS
+   ============================================ */
+
+.form-control {
+    border: 1px solid #d4dadf;
+    border-radius: 5px;
+    padding: 12px 14px;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    margin-bottom: 16px;
+    background-color: #ffffff;
+}
+
+.form-control:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+    background-color: #ffffff;
+    outline: none;
+}
+
+label {
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 8px;
+    font-size: 13px;
+    letter-spacing: 0.2px;
+    display: block;
+}
+
+div:has(> label) {
+    margin-bottom: 14px;
+}
+
+/* ============================================
+   SPACING ET LAYOUT
+   ============================================ */
+
+.row {
+    gap: 25px;
+}
+
+.col-md-4 {
+    margin-bottom: 0;
+}
+
+.col-md-8 {
+    margin-bottom: 0;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+    .table {
+        font-size: 12px;
+    }
+
+    .table thead th,
+    .table tbody td {
+        padding: 12px 10px;
+        font-size: 12px;
+    }
+
+    .btn {
+        padding: 6px 12px;
+        font-size: 11px;
+        margin-right: 4px;
+    }
+
+    h1 {
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+
+    .card-body {
+        padding: 20px;
+    }
+
+    .form-control {
+        margin-bottom: 12px;
+        padding: 10px 12px;
+    }
+}
